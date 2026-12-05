@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.backup
+*_backup.py
+history.pycc
+

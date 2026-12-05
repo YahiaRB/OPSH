@@ -1,0 +1,8 @@
+# OPSH Configuration
+export OPSH_USER=Yahia
+export OPSH_VERSION=1.0
+export OPSH_MODE=ROLE3
+export USERNAME=Yahia
+export CITY=Sale
+export VERSION=1.0
+
